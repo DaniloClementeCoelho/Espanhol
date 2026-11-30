@@ -46,3 +46,10 @@
 | 27/11/2026 | **el salón** | a sala (de estar); artigo masculino. Produziu «la salón», corrigiu para «el salón» após pistas | **Ativo** |
 | 27/11/2026 | **aquel / aquella** | aquele / aquela; concordar com substantivo: «aquella puerta» (não «aquel puerta») | **Ativo** |
 | 27/11/2026 | **muchos / muy** | muitos / muito; «muchos amigos», não «muy amigos» | **Ativo** |
+
+| 30/11/2026 | **el billete / la entrada** | bilhete / ingresso; dificuldade recorrente com «la billete», depois recuperação de «el billete»; manter revisão sem considerar resolvido | **Ativo** |
+| 30/11/2026 | **los sándwiches** | os sanduíches; duas ocorrências de artigo singular «el» com substantivo plural | **Ativo** |
+| 30/11/2026 | **vivir / vive** | morar / mora; interferência «Mi madre mora» em vez de «Mi madre vive» | **Ativo** |
+| 30/11/2026 | **mayor / menor** | mais velho(a) / mais novo(a) em relações de idade; «más vieja» e «más nueva» usados em exercício de família | **Ativo** |
+| 30/11/2026 | **tu / tus** | teu/seu, singular e plural; «Tu padres» em vez de «Tus padres» | **Ativo** |
+| 30/11/2026 | **y** | e; «Mi padre e mi mama» em vez de «Mi padre y mi mamá» | **Ativo** |
