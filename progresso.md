@@ -99,3 +99,15 @@ Após o bloco inicial (perguntas 1–9), o aluno completou as perguntas 10–20 
 **Dificuldades observadas:** «la tijera» antes de «las tijeras»; «asciendida/acendidas» antes de «encendida/encendidas»; «en la salón» antes de «en el salón»; alternância «allí» por «ahí»; «custan» por «cuestan»; «aquel puerta» por «aquella puerta»; mistura de português/inglês («with my», «and», «e», «lá», «na») na tradução; «muy amigos» por «muchos amigos». Na frase «Nuestra casa tiene tres habitaciones en quatro puertas», o alvo era «dos puertas». A resposta final «Nuestra casa es pequeña» foi concluída pelo aluno, apesar de feedback prematuro na sessão.
 
 **Próximas prioridades:** (1) automatizar «encendida/encendidas», «las tijeras» e «las gafas» em frases novas; (2) distinguir «ahí/allí/allá» sem pistas; (3) treinar «cuesta/cuestan», «mucho/muy», «y», artigos e demonstrativos em traduções completas. Não alterar nível A1 autodeclarado nem considerar pronúncia comprovada por transcrição.
+
+## Sessão de 2026-11-30 — preços (página 24) e família (página 21)
+
+**Atividade:** 20 traduções PT→ES sobre preços, repetidas em uma segunda rodada de 20, seguidas de 20 traduções sobre família. Total de **60 respostas** registradas na transcrição, com feedback formativo. O aluno solicitou repetição mais rápida e depois troca de página. Não há confirmação de estudo autônomo até a página 25; houve prática de exercícios das páginas 21 e 24.
+
+**Resultados formativos comunicados:** segunda rodada de preços: **8/10** no feedback oral (uma mensagem escrita anterior indicou 8,5/10); família: **8/10** no feedback oral (uma mensagem escrita anterior indicou 8,5/10). Essas notas não são padronizadas; não consolidar como avaliação CEFR. Houve progresso visível entre rodadas em «¿Cuánto cuesta(n)...?», «el billete», «autobús», «las entradas» e artigos plurais, mas persistiu «el sándwiches» e houve troca de singular/plural em uma frase.
+
+**Ponto forte comprovado:** produção correta e recorrente de «¿Cuánto cuestan los libros?», «¿Cuánto cuestan las manzanas?», «¿Cuánto cuesta el billete de metro?», «Mi hermano tiene dos hijos», «Mis abuelos viven aquí», «Mi prima tiene tres hijos» e «Mi abuela cocina muy bien».
+
+**Correções prioritárias:** (1) concordância «los sándwiches», «tus padres» e «cuesta/cu(e)stan» com singular/plural; (2) parentesco «hermana mayor», «prima menor» e «vive» em vez de «mora»; (3) «y» em vez de «e» na conjunção comum. Vocabulário útil: «el billete», «la entrada», «los sándwiches», «mayor/menor», «vivir». «Mi mamá» é correto, com acento. «Del tren», «del museo» e «del concierto» podem ser adequados conforme o contexto, apesar de algumas correções excessivas na aula.
+
+**Próxima prioridade:** traduções inéditas e espontâneas que misturem preços, família, possessivos e concordância, com menos pistas; conferir pronúncia apenas com áudio efetivamente disponível. Nível permanece **A1 autodeclarado**, sem avaliação formal de fala, escuta, leitura e escrita.
