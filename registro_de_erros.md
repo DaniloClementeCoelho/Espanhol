@@ -112,3 +112,20 @@ Fonte: transcrição SRT da aula; pronúncia acústica não validada. Formas cor
 |2026-11-27|Vocabulário/número|«Nuestra casa tiene tres habitaciones en quatro puertas»|«Nuestra casa tiene tres habitaciones y dos puertas»|Pergunta 4; número da frase-alvo trocado e interferência de «en»|Active|
 
 **Evidência de acerto:** «Yo tengo hambre», «¿Cuánto cuesta eso?», «Nuestra hija tiene quince años y está ahí en el salón», «Ellos tienen hambre, pero no tienen dinero», «Las tijeras están allí». O feedback oral por vezes corrigiu formas que já estavam certas (por exemplo, «están»); preservar a produção literal como referência.
+
+## Sessão de 2026-11-30 — preços e família (transcrição SRT)
+
+Foram realizados dois conjuntos de 20 traduções sobre preços (segunda rodada de repetição) e um conjunto de 20 sobre família. As formas abaixo são produções transcritas, não diagnóstico acústico. Não repetir registros anteriores como novos erros históricos.
+
+|Data|Categoria|Produção real|Forma-alvo / observação|Contexto|Status|
+|-|-|-|-|-|
+|2026-11-30|Concordância de artigo e número|«¿Cuánto cuestan el cafés?»; na repetição «¿Cuánto cuestan los cafés?»|«los cafés»|Preços, primeira e segunda rodadas; melhora em repetição|Improving|
+|2026-11-30|Gênero de substantivo|«la billete» em frases sobre ônibus, cinema e concerto; depois «el billete» em novas respostas|«el billete» ou «la entrada» conforme o contexto|Preços, primeira rodada; repetição com melhora|Improving|
+|2026-11-30|Concordância plural|«¿Cuánto cuestan el sandwiches?»; repetição «¿Cuánto cuestan el sándwiches?»|«¿Cuánto cuestan los sándwiches?»|Preços, ambas as rodadas|Active|
+|2026-11-30|Concordância verbal e número|«¿Cuánto cuesta las entradas del concierto?»; repetição de frase singular como «¿Cuánto cuestan las entradas del cine?»|«cuestan las entradas» para plural; «cuesta la entrada» para singular|Preços, primeira e segunda rodadas|Improving|
+|2026-11-30|Interferência lexical do português|«Mi madre mora con mi abuela»|«Mi madre vive con mi abuela» (também existe «reside»)|Família, pergunta 2|Active|
+|2026-11-30|Comparativos de idade|«Tengo una hermana más vieja»; «Tengo una prima más nueva»|«una hermana mayor»; «una prima menor» (preferidos para parentesco)|Família, perguntas 3 e 16; «más vieja» não é necessariamente agramatical|Active|
+|2026-11-30|Possessivo plural|«Tu padres viven contigo»|«Tus padres viven contigo»|Família, pergunta 11; correção omitida durante a aula|Active|
+|2026-11-30|Conjunção|«Mi padre e mi mama trabajan»|«Mi padre y mi mamá trabajan»|Família, pergunta 17; «mamá» é válido, não exige substituição por «madre»|Active|
+
+**Atenção à precisão do feedback:** «los billetes del tren», «las entradas del museo» e «la entrada del concierto» são construções possíveis, conforme o sentido; não registrar como erros absolutos. «¿Cuánto cuesta el jugo de naranja?» é correto em espanhol latino-americano. As observações fonéticas feitas na aula não são verificáveis pela transcrição isolada.
