@@ -129,3 +129,16 @@ Foram realizados dois conjuntos de 20 traduções sobre preços (segunda rodada 
 |2026-11-30|Conjunção|«Mi padre e mi mama trabajan»|«Mi padre y mi mamá trabajan»|Família, pergunta 17; «mamá» é válido, não exige substituição por «madre»|Active|
 
 **Atenção à precisão do feedback:** «los billetes del tren», «las entradas del museo» e «la entrada del concierto» são construções possíveis, conforme o sentido; não registrar como erros absolutos. «¿Cuánto cuesta el jugo de naranja?» é correto em espanhol latino-americano. As observações fonéticas feitas na aula não são verificáveis pela transcrição isolada.
+
+## 2026-12-01 — SER e TENER (15 frases)
+
+Exercício oral PT→ES, 15 frases. Produções extraídas de transcrição; não há verificação acústica da pronúncia. Correções relevantes, sem duplicar os registros anteriores:
+
+|Data|Categoria|Produção real|Forma corrigida|Contexto/fonte|Frequência observada|Status|
+|-|-|-|-|-|-|-|
+|2026-12-01|Quantificador|«tenemos muy amigos»; «tiene muy paciencia»|«tenemos muchos amigos»; «tiene mucha paciencia»|Frases 5–6; recorrência de mucho/muy|2 nesta sessão|Active|
+|2026-12-01|Interferência lexical PT→ES|«tienen teste amanhã»; «no son daqui»; «una equipe pequeña»; «un bom plano»; «tiene bons exemplos»; «es engenheira»; «os mesmos objetivos»|«tienen un examen mañana»; «no son de aquí»; «un equipo pequeño»; «un buen plan»; «tiene buenos ejemplos»; «es ingeniera»; «los mismos objetivos»|Frases 7, 11–15; houve autocorreção em outras frases|Múltiplas formas|Active|
+|2026-12-01|Vocabulário feriados/férias|«pocos vacaciones este mes»|«pocos días festivos este mes»|Frase 10; aluno solicitou registrar «festivo»|1|Active|
+|2026-12-01|Gênero e concordância|«una equipe pequeña»|«un equipo pequeño»|Frase 12; «equipo» é masculino|1|Active|
+
+A resposta «no tienen coches» é gramatical e não deve ser marcada como erro absoluto. «San Paulo» foi aceito na aula como referência à cidade São Paulo; não inferir pronúncia a partir da transcrição.
