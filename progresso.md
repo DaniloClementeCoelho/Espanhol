@@ -111,3 +111,13 @@ Após o bloco inicial (perguntas 1–9), o aluno completou as perguntas 10–20 
 **Correções prioritárias:** (1) concordância «los sándwiches», «tus padres» e «cuesta/cu(e)stan» com singular/plural; (2) parentesco «hermana mayor», «prima menor» e «vive» em vez de «mora»; (3) «y» em vez de «e» na conjunção comum. Vocabulário útil: «el billete», «la entrada», «los sándwiches», «mayor/menor», «vivir». «Mi mamá» é correto, com acento. «Del tren», «del museo» e «del concierto» podem ser adequados conforme o contexto, apesar de algumas correções excessivas na aula.
 
 **Próxima prioridade:** traduções inéditas e espontâneas que misturem preços, família, possessivos e concordância, com menos pistas; conferir pronúncia apenas com áudio efetivamente disponível. Nível permanece **A1 autodeclarado**, sem avaliação formal de fala, escuta, leitura e escrita.
+
+## 2026-12-01 — SER e TENER (15 frases)
+
+**Atividade:** 15 traduções orais PT→ES com SER e TENER no presente, incluindo negativas, singular/plural e revisão de vocabulário. Notas atribuídas durante a aula: 9, 10, 10, 10, 7, 7, 6 (repetição da 7: 8), 10, 10, 6, 8, 7, 7, 7, 7. **Nota geral comunicada: 8/10**, avaliação formativa, não teste CEFR.
+
+**Ponto forte comprovado:** conjugação de SER/TENER em «Nosotros somos amigos y tenemos tiempo hoy», «Ellos son mis padres y tienen una casa grande», «Yo no soy médico, pero tengo un hermano médico», «Mi jefe no es paciente y no tiene tiempo»; estruturas negativas e plurais bem construídas.
+
+**Correções observadas:** (1) «muchos amigos» e «mucha paciencia», não «muy» antes de substantivos; (2) evitar transferência lexical do português: «examen mañana», «de aquí», «ingeniera», «buen plan», «buenos ejemplos», «los mismos objetivos»; (3) gênero «un equipo pequeño» e distinção «días festivos» (feriados) / «vacaciones» (férias).
+
+**Vocabulário para revisão:** «festivo / día festivo» e «equipo» solicitados expressamente; ambos devem permanecer Ativo até evidência recorrente de domínio e pronúncia. Pronúncia não avaliada acusticamente nesta transcrição. **Próxima prioridade:** uso espontâneo de mucho/muy/muchos/muchas, artigos e gênero, mais frases com SER/TENER e interferências do português. Nível A1 autodeclarado; sem avaliação formal de quatro habilidades.
