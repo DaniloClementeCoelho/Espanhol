@@ -53,3 +53,4 @@
 | 30/11/2026 | **mayor / menor** | mais velho(a) / mais novo(a) em relações de idade; «más vieja» e «más nueva» usados em exercício de família | **Ativo** |
 | 30/11/2026 | **tu / tus** | teu/seu, singular e plural; «Tu padres» em vez de «Tus padres» | **Ativo** |
 | 30/11/2026 | **y** | e; «Mi padre e mi mama» em vez de «Mi padre y mi mamá» | **Ativo** |
+| 01/12/2026 | **festivo / día festivo** | feriado; **días festivos** = feriados. Solicitado expressamente pelo aluno após confundir com «vacaciones» (férias) na frase «tenemos pocos días festivos este mes». | **Ativo** |
