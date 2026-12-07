@@ -58,3 +58,4 @@
 | 01/12/2026 | **el equipo** | a equipe; substantivo masculino: «un equipo pequeño». Solicitado expressamente após dizer «una equipe pequeña». | **Ativo** |
 | 07/12/2026 | **exigente** | exigente, rigoroso(a); aluno solicitou inclusão expressa após hesitar na produção oral de «El director es muy exigente». Pronúncia: e-xi-GEN-te; o **g** antes de **e** tem som semelhante ao **j** espanhol. Revisar em fala espontânea. | **Ativo** |
 | 07/12/2026 | **todavía** | ainda; em «Usted es muy dedicado, pero no tiene mucha experiencia todavía», aluno usou «ainda» em português e solicitou inclusão para praticar. Pronúncia: to-da-VÍ-a, com acento no í. | **Ativo** |
+| 07/12/2026 | **consejos / el consejo** | conselhos / o conselho; aluno usou «conselhos» em português ao traduzir «Mi abuela es muy paciente y siempre tiene buenos consejos» e pediu inclusão. Pronúncia: con-SE-jos, com **j** espanhol; revisar «buenos consejos». | **Ativo** |
