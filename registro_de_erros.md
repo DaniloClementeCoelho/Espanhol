@@ -142,3 +142,23 @@ Exercício oral PT→ES, 15 frases. Produções extraídas de transcrição; nã
 |2026-12-01|Gênero e concordância|«una equipe pequeña»|«un equipo pequeño»|Frase 12; «equipo» é masculino|1|Active|
 
 A resposta «no tienen coches» é gramatical e não deve ser marcada como erro absoluto. «San Paulo» foi aceito na aula como referência à cidade São Paulo; não inferir pronúncia a partir da transcrição.
+
+## Sessão de 2026-12-07 — SER/TENER, 20 traduções orais
+
+Evidência extraída da transcrição; distinguir erros de tradução, variantes gramaticais e autocorreções. As notas 10/10 finais refletem frequentemente repetição guiada, não domínio espontâneo. Sem avaliação acústica confiável.
+
+|Data|Categoria|Produção observada|Alvo / observação|Frases|Status|
+|---|---|---|---|---|---|
+|2026-12-07|Quantificador e conjugação|«tienes mui problemas»; «tiene mui problemas»|«tienen muchos problemas»; correção após várias tentativas|5|Active|
+|2026-12-07|Possessivo e interferência|«mi hijos», «exames»|«mis hijos», «exámenes»; depois correto|7|Improving|
+|2026-12-07|Vocabulário e concordância|«ascendidas», «passadero», «una tijera», «in mi mano»|«encendida», «pasillo», «unas tijeras», «en la mano»; várias repetições guiadas|3|Active|
+|2026-12-07|Precisão lexical e interferência|«muchos ejemplos» por «buenos ejemplos»; «bons», «exemplos», «mais joven»|«buenos ejemplos», «más joven»; repetição final correta|9|Active|
+|2026-12-07|Conjugação e interferência|«cada equipo tienen/tien», «un plano», «los mesmos»|«cada equipo tiene un plan diferente», «los mismos»; muitas tentativas até acerto|10|Active|
+|2026-12-07|Omissão|«no tienen tiempo hoy»|«no tienen tiempo suficiente hoy»; depois correto|11|Improving|
+|2026-12-07|Precisão semântica|«inteligente», «importante hoy» por «exigente», «difícil esta noche»|«El director es muy exigente y tiene una decisión difícil esta noche»; corrigido; aluno pediu incluir «exigente»|13|Active|
+|2026-12-07|Interferência PT→ES|«ainda»|«todavía»; corrigido e incluído no banco a pedido|14|Active|
+|2026-12-07|Interferência PT→ES|«bons conselhos»|«buenos consejos»; corrigido e «consejos» incluído a pedido|17|Active|
+|2026-12-07|Fidelidade ao enunciado|«esta semana» por «este mes»; omissão de «siempre»; adição de «mucho»|«este mes», «siempre tienen tiempo»; correções guiadas|18,20|Improving|
+|2026-12-07|Gênero/conjunção/omissão|«Mi jefe ... y todavía tiene» para «minha chefe ... mas ainda tem»; «Mi hermana es profesora» sem «mayor»|«Mi jefa ... pero todavía tiene»; «Mi hermana mayor es profesora»; feedback oral não sinalizou|6,15|Active|
+
+**Não marcar como erro:** «yo tengo» com pronome explícito é correto; «tiene siempre buenos consejos» é possível, embora «siempre tiene» seja mais habitual; «muchos buenos ejemplos» é gramatical mas não fiel ao alvo sem «muitos». A frase 12 transcrita «responsáveis» merece reteste da forma espanhola «responsables», sem afirmar falha fonética. Focar precisão lexical e fidelidade à frase, sem inferir pronúncia apenas do texto.
