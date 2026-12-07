@@ -56,3 +56,4 @@
 | 01/12/2026 | **festivo / día festivo** | feriado; **días festivos** = feriados. Solicitado expressamente pelo aluno após confundir com «vacaciones» (férias) na frase «tenemos pocos días festivos este mes». | **Ativo** |
 
 | 01/12/2026 | **el equipo** | a equipe; substantivo masculino: «un equipo pequeño». Solicitado expressamente após dizer «una equipe pequeña». | **Ativo** |
+| 07/12/2026 | **exigente** | exigente, rigoroso(a); aluno solicitou inclusão expressa após hesitar na produção oral de «El director es muy exigente». Pronúncia: e-xi-GEN-te; o **g** antes de **e** tem som semelhante ao **j** espanhol. Revisar em fala espontânea. | **Ativo** |
