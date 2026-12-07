@@ -121,3 +121,17 @@ Após o bloco inicial (perguntas 1–9), o aluno completou as perguntas 10–20 
 **Correções observadas:** (1) «muchos amigos» e «mucha paciencia», não «muy» antes de substantivos; (2) evitar transferência lexical do português: «examen mañana», «de aquí», «ingeniera», «buen plan», «buenos ejemplos», «los mismos objetivos»; (3) gênero «un equipo pequeño» e distinção «días festivos» (feriados) / «vacaciones» (férias).
 
 **Vocabulário para revisão:** «festivo / día festivo» e «equipo» solicitados expressamente; ambos devem permanecer Ativo até evidência recorrente de domínio e pronúncia. Pronúncia não avaliada acusticamente nesta transcrição. **Próxima prioridade:** uso espontâneo de mucho/muy/muchos/muchas, artigos e gênero, mais frases com SER/TENER e interferências do português. Nível A1 autodeclarado; sem avaliação formal de quatro habilidades.
+
+## Sessão de 2026-12-07 — SER/TENER no presente (20 frases)
+
+**Atividade:** 20 traduções orais PT→ES, concluídas, com correções e repetições; feedbacks por frase em escala 0–10, frequentemente chegando a 10/10 **após orientação**. Não equivalem a 20 acertos espontâneos nem a teste CEFR. Pronúncia acústica não verificável por transcrição.
+
+**Ponto forte comprovado:** produção espontânea correta em «Nosotros somos muy organizados, pero no tenemos mucha paciencia» (frase 8), «Ellos son muy organizados y tienen mucho trabajo esta semana» (16), «Nosotros somos muy cautelosos y tenemos muchas preguntas ahora» (19); uso adequado de «un equipo pequeño», «muy» com adjetivos e «muchos/mucha» em várias respostas.
+
+**Correções sustentadas:** (1) alternância «muy/mucho(s)» e concordância «tiene/tienen», «mi/mis» (frases 5, 7, 10); (2) interferências do português e recuperação lexical «exámenes», «buenos ejemplos», «plan», «consejos», «todavía», «exigente» (7, 9, 10, 13, 14, 17); (3) precisão do enunciado e omissões («siempre», «suficiente», «este mes», «pero», «todavía»), mesmo quando a resposta é gramatical (11, 13–15, 18, 20).
+
+**Revisão guiada:** «La luz está encendida en el pasillo y tengo unas tijeras en la mano» (3) foi repetida várias vezes até produção correta; «Nuestros objetivos son los mismos, pero cada equipo tiene un plan diferente» (10) exigiu várias tentativas. «Mi abuela es muy paciente y siempre tiene buenos consejos» (17) correta após correção. «Yo» explícito em «yo tengo» é gramatical e não deve ser marcado como erro. «Mi jefe» é masculino, enquanto a frase-alvo 15 pedia «minha chefe» (*mi jefa*); «y» no lugar de «pero» também altera o contraste, apesar da nota oral 10. Na frase 6, a resposta final omitiu «mayor» (*mi hermana mayor*), embora tenha recebido 10. «Tiene siempre» não é necessariamente agramatical, embora «siempre tiene» seja mais neutro. «Muchos buenos ejemplos» é gramatical, mas adiciona quantidade não pedida.
+
+**Vocabulário:** inclusão expressa de «exigente», «todavía», «consejos» no banco nesta sessão; manter Ativo. «Encendida», «pasillo», «las tijeras», «el equipo», «muchos/muy», «buenos ejemplos» ainda merecem revisão sem pistas.
+
+**Próxima prioridade:** frases inéditas sem modelo prévio com SER/TENER, *cada equipo tiene*, *tienen*, *muy/muchos/mucha*, possessivos plurais e vocabulário ativo; testar retenção após intervalo e trabalhar pronúncia com áudio. Nível permanece **A1 autodeclarado**, sem avaliação formal das quatro habilidades.
