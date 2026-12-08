@@ -60,3 +60,5 @@
 | 07/12/2026 | **todavía** | ainda; em «Usted es muy dedicado, pero no tiene mucha experiencia todavía», aluno usou «ainda» em português e solicitou inclusão para praticar. Pronúncia: to-da-VÍ-a, com acento no í. | **Ativo** |
 | 07/12/2026 | **consejos / el consejo** | conselhos / o conselho; aluno usou «conselhos» em português ao traduzir «Mi abuela es muy paciente y siempre tiene buenos consejos» e pediu inclusão. Pronúncia: con-SE-jos, com **j** espanhol; revisar «buenos consejos». | **Ativo** |
 | 08/12/2026 | **después** | depois; pronúncia **des-PUÉS**, com tonicidade na última sílaba e ditongo *ue*. Solicitado expressamente pelo aluno após hesitação na repetição oral de «Tú tienes tiempo después y eres paciente». | **Ativo** |
+
+<!-- 2026-12-08: «después» já incluído a pedido do aluno nesta sessão; permanece Ativo. «exigente» já existia, não duplicar. Revisar «estadístico», «la misma edad», «mucho contacto», «adolescente», «niño» a partir das dificuldades observadas, sem criar entradas duplicadas. -->
