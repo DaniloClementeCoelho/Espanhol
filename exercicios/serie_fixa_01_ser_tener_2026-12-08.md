@@ -39,3 +39,7 @@ A lista abaixo foi criada antes da aula; o professor improvisou outras frases du
 13. Eu tenho um ingresso, mas meus amigos têm dois.
 14. O relógio é vermelho e a lâmpada é amarela.
 15. Você é muito dedicado, mas ainda tem pouca experiência.
+
+## Planejamento de revisão — 2026-12-08
+
+O aluno observou corretamente que a rodada não cobriu diversas entradas Ativo do banco. **Não substituir as 15 frases fixas já praticadas**: preservar comparabilidade da nota inicial. Criar rodadas complementares separadas, priorizando vocabulário ativo não coberto, com SER/TENER no presente sempre que natural. Prioridade: encendida, las tijeras, las gafas, el suelo, mojado, peligroso, todavía, pasillo, oscuro, habitación, lleno, el reloj, el mensaje, la calle, cargador, el alumno, el billete, consejos. Fazer cobertura rastreável sem marcar como Resolvido apenas por repetição guiada. Avaliar primeira tentativa, pronúncia e retenção em sessões distintas.
