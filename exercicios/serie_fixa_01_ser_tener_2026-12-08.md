@@ -44,14 +44,21 @@ A lista abaixo foi criada antes da aula; o professor improvisou outras frases du
 
 O aluno observou corretamente que a rodada não cobriu diversas entradas Ativo do banco. **Não substituir as 15 frases fixas já praticadas**: preservar comparabilidade da nota inicial. Criar rodadas complementares separadas, priorizando vocabulário ativo não coberto, com SER/TENER no presente sempre que natural. Prioridade: encendida, las tijeras, las gafas, el suelo, mojado, peligroso, todavía, pasillo, oscuro, habitación, lleno, el reloj, el mensaje, la calle, cargador, el alumno, el billete, consejos. Fazer cobertura rastreável sem marcar como Resolvido apenas por repetição guiada. Avaliar primeira tentativa, pronúncia e retenção em sessões distintas.
 
-## Ampliação fixa — frases 16 a 20 (08/12/2026)
-
-Solicitada pelo aluno para completar 20 frases e cobrir itens Ativo omitidos. Repetir as mesmas cinco nas próximas sessões; avaliar a primeira tentativa. Incluem SER/TENER e, quando necessário, ESTAR para uso natural.
+## Ampliação fixa — frases 16 a 20 efetivamente praticadas (08/12/2026)
 
 16. A lâmpada está ligada e minha irmã tem uma tesoura.
+17. Os óculos estão no chão e ainda estão molhados.
+18. Essa rua é perigosa e não temos pressa.
+19. Meu quarto é confortável e eu tenho óculos novos.
+20. Ainda não temos tempo e a janela está aberta.
+
+**Avaliação inicial das cinco:** 8,5; 8,0; 7,5; 8,5; 10,0, respectivamente. Nota geral oral das 20: **8,0/10**, com base nas primeiras tentativas. Repetir as 20 frases efetivamente praticadas, sem mudar a redação, para comparar evolução. A frase 17 requer «mojadas» concordando com «las gafas». «Confortable» é palavra espanhola válida; «cómoda» é alternativa habitual.
+
+### Histórico — frases 17–20 planejadas, mas substituídas oralmente
+
 17. Eu tenho os óculos e você tem um carregador.
 18. O chão está molhado e é perigoso.
 19. O corredor é escuro, mas o quarto tem uma lâmpada.
 20. Eu ainda tenho uma mensagem e o relógio é vermelho.
 
-Cobertura-alvo: **la lámpara, encendida, las tijeras, las gafas, cargador, el suelo, mojado, peligroso, pasillo, oscuro, habitación, todavía, el mensaje, el reloj, rojo**. A frase 16 usa singular português «uma tesoura» → espanhol preferencial «unas tijeras». Não fornecer gabarito antes da tentativa. Primeira rodada destas cinco ainda pendente.
+Essas frases não foram as efetivamente usadas na primeira rodada. Não substituí-las silenciosamente nas próximas revisões.
