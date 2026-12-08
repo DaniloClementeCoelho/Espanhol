@@ -162,3 +162,16 @@ Evidência extraída da transcrição; distinguir erros de tradução, variantes
 |2026-12-07|Gênero/conjunção/omissão|«Mi jefe ... y todavía tiene» para «minha chefe ... mas ainda tem»; «Mi hermana es profesora» sem «mayor»|«Mi jefa ... pero todavía tiene»; «Mi hermana mayor es profesora»; feedback oral não sinalizou|6,15|Active|
 
 **Não marcar como erro:** «yo tengo» com pronome explícito é correto; «tiene siempre buenos consejos» é possível, embora «siempre tiene» seja mais habitual; «muchos buenos ejemplos» é gramatical mas não fiel ao alvo sem «muitos». A frase 12 transcrita «responsáveis» merece reteste da forma espanhola «responsables», sem afirmar falha fonética. Focar precisão lexical e fidelidade à frase, sem inferir pronúncia apenas do texto.
+
+## 2026-12-08 — série oral SER/TENER (primeiras tentativas)
+
+- «Soy brasileño y soy estatístico» → «Soy brasileño y soy estadístico» (interferência lexical PT→ES).
+- «Ello tiene dos hijos e ellos son muy curiosos» → «Él tiene dos hijos y ellos son muy curiosos» (pronome e conjunção; depois repetiu corretamente).
+- «Nosotros somos vecinos y tenemos a mesma idade» → «Nosotros somos vecinos y tenemos la misma edad» (artigo e vocabulário).
+- «Mi hija es joven y mi hijo es pequeño» → «Mi hija es adolescente y mi hijo es un niño» (sentido não equivalente ao enunciado).
+- «Soy diretor de datos y tengo una equipo grande» → «Soy director de datos y tengo un equipo grande» (forma lexical e gênero; aluno se autocorrigiu para «un equipo»).
+- «Ellos son vecinos, pero no tienen muy contacto» → «... no tienen mucho contacto» (muy/mucho).
+- «Tú eres brasileño y tienes una rutina puxada» → «... una rutina exigente» (interferência PT→ES; depois repetiu corretamente).
+- «No tengo certeza ahora, pero soy organizado» → «No estoy seguro ahora, pero soy organizado» (forma mais idiomática; «tener certeza» não deve ser rotulado categoricamente como impossível).
+- Frase 15 foi completada com «claros» após «objetivos»; não tratar como omissão definitiva.
+- Pronúncia de «después» foi solicitada e praticada; evitar inferir precisão fonética apenas do SRT.
