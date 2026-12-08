@@ -1,6 +1,28 @@
 # Série fixa 01 — SER e TENER no presente
 
-Criada em 2026-12-08. Repetir as mesmas 15 frases em sessões futuras, na mesma numeração, sem substituir frases. Tradução oral português → espanhol, uma frase por vez. Não revelar o gabarito antes da tentativa. Avaliar de 0 a 10 ao final de cada rodada, dar feedback em português e registrar evidências reais. Repetição guiada não significa domínio. Priorizar pronúncia com áudio.
+Criada em 2026-12-08; consolidada após a primeira rodada oral. **Repetir as 15 frases efetivamente praticadas abaixo**, na mesma ordem, uma por vez, sem antecipar gabarito. Nota 0–10 com base na primeira tentativa, seguida de feedback em português. Priorizar pronúncia e precisão. Referência da rodada inicial: **8,0/10** (nota confirmada após esclarecimento; houve menção oral anterior a 8,5).
+
+1. Eu sou brasileiro e sou estatístico.
+2. Ele tem dois filhos e eles são muito curiosos.
+3. Nós somos vizinhos e temos a mesma idade.
+4. Minha filha é adolescente e meu filho é criança.
+5. Nós não temos tempo hoje, mas somos organizados.
+6. Eles têm uma reunião agora e são pontuais.
+7. Eu sou diretor de dados e tenho uma equipe grande.
+8. Você tem tempo depois e é paciente.
+9. Ele é professor e tem muita paciência.
+10. Nós temos uma dúvida e somos curiosos.
+11. Eles são vizinhos, mas não têm muito contato.
+12. Você é brasileiro e tem uma rotina puxada.
+13. Eu não tenho certeza agora, mas sou organizado.
+14. Ela tem dois filhos e é muito organizada.
+15. Nós somos pacientes e temos objetivos claros.
+
+**Notas:** para «você», aceitar «tú» e «usted» com a conjugação adequada; foco principal América Latina. «Vos» pode ser apresentado como variante regional. Na frase 13, «no estoy seguro» é idiomático, mas não tratar «no tengo certeza» como erro absoluto. Frase 15 foi completada pelo aluno com «claros» após pequena sobreposição da fala do professor.
+
+## Registro histórico — lista inicialmente preparada, mas não utilizada nesta rodada
+
+A lista abaixo foi criada antes da aula; o professor improvisou outras frases durante a prática. Para cumprir o pedido de repetir **as mesmas frases já praticadas**, usar a lista principal acima, não esta lista de rascunho.
 
 1. Eu sou brasileiro e sou estatístico.
 2. Minha irmã é muito exigente.
@@ -17,11 +39,3 @@ Criada em 2026-12-08. Repetir as mesmas 15 frases em sessões futuras, na mesma 
 13. Eu tenho um ingresso, mas meus amigos têm dois.
 14. O relógio é vermelho e a lâmpada é amarela.
 15. Você é muito dedicado, mas ainda tem pouca experiência.
-
-## Foco e histórico
-
-- SER: soy, eres, es, somos, son; TENER: tengo, tienes, tiene, tenemos, tienen.
-- Vocabulário ativo: exigente, el equipo, habitación, pasillo, gafas, llaves, mayor, alumno, consejos, billete/entrada, reloj, lámpara, todavía.
-- Concordância e artigos: la habitación, el pasillo, las gafas, las llaves, el equipo; muchos amigos, buenos consejos.
-- A palavra «você» é tratada como «tú» nesta série, e «vocês» como «ustedes»; manter essa convenção nas revisões.
-- 2026-12-08: série preparada; nenhuma resposta do aluno ainda avaliada.
