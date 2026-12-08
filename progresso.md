@@ -147,3 +147,11 @@ Após o bloco inicial (perguntas 1–9), o aluno completou as perguntas 10–20 
 **Nota metodológica:** houve 15 enunciados efetivamente praticados que não coincidem integralmente com a lista originalmente preparada no arquivo da série fixa. A série oral real foi consolidada no arquivo de exercícios para repetições futuras. A primeira resposta da frase 15 foi completada posteriormente com «claros»; não computar como omissão definitiva. A pronúncia exige observação de áudio, não somente SRT. Priorizar repetição das mesmas 15 frases sem pistas e aferir primeiras tentativas.
 
 **Preferência de variante:** foco em América Latina; priorizar «tú», ensinar «usted» e familiarizar com «vos» conforme região. Não tratar «usted» como erro gramatical quando corretamente conjugado.
+
+## 2026-12-08 — continuação das frases 16–20
+
+**Nota geral comunicada para as 20 frases:** **8,0/10**, com base nas primeiras respostas (estimativa formativa; nem todas as 20 frases tiveram nota individual). Notas orais das cinco últimas: 16 = 8,5; 17 = 8,0; 18 = 7,5; 19 = 8,5; 20 = 10,0. Média dessas cinco notas orais: 8,5. Não confundir média das cinco com nota geral das vinte.
+
+**Acertos:** «está encendida», «las gafas», «todavía», «mi habitación», «tengo gafas nuevas» e frase 20 completa correta. **Dificuldades:** «la lámpara» (acento na primeira sílaba; pediu soletração), «unas tijeras», «el suelo» (usou português «chão»), «mojadas» (concordância feminina plural), «peligrosa» e «tenemos» (disse «perigosa», «tienemos»). «Confortable» não é necessariamente incorreto em espanhol, embora «cómoda» seja mais usual.
+
+**Desvio importante:** as frases 17–20 proferidas pelo professor diferiram das cinco novas frases anteriormente salvas no GitHub. Arquivo de série fixa atualizado para preservar as frases efetivamente praticadas, com histórico da versão inicialmente planejada. Na próxima revisão, repetir as 20 efetivamente usadas. Prioridade: vocabulário ativo não recuperado sem pistas e concordância, sem inferir domínio fonético de SRT.
