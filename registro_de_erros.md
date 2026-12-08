@@ -175,3 +175,13 @@ Evidência extraída da transcrição; distinguir erros de tradução, variantes
 - «No tengo certeza ahora, pero soy organizado» → «No estoy seguro ahora, pero soy organizado» (forma mais idiomática; «tener certeza» não deve ser rotulado categoricamente como impossível).
 - Frase 15 foi completada com «claros» após «objetivos»; não tratar como omissão definitiva.
 - Pronúncia de «después» foi solicitada e praticada; evitar inferir precisão fonética apenas do SRT.
+
+## 2026-12-08 — continuação, frases 16–20 (primeira tentativa)
+
+- 16: «La luz está encendida y mi hermana tiene una...»; «la luz» é aceitável para luz, mas o alvo era «la lámpara»; não recuperou «tijeras» sem pista. Após dica, praticou «la lámpara» e «las tijeras»; preferível «unas tijeras» para «uma tesoura». Nota oral: 8,5/10.
+- 17: «Las gafas están en el chão y todavía están mojados» → «Las gafas están en el suelo y todavía están mojadas». «Chão» é interferência do português; «gafas» feminino plural exige «mojadas». Nota oral: 8/10.
+- 18: «Esa calle es perigosa y no tienemos... prisa» → «Esa calle es peligrosa y no tenemos prisa». Erros lexicais/conjugação. Nota oral: 7,5/10.
+- 19: «Mi habitación es confortable... y tengo gafas nuevas». «Confortable» existe em espanhol; «cómoda» é opção mais habitual nesse contexto, não tratar «confortable» como erro absoluto. Pediu repetição do enunciado antes de completar. Nota oral: 8,5/10.
+- 20: «Todavía no tenemos tiempo y la ventana está abierta» (resposta concluída após sobreposição). Correta. Nota oral: 10/10.
+
+**Nota geral oral informada:** 8,0/10 nas 20 frases, somente primeiras tentativas; estimativa formativa, não cálculo reproduzível a partir de todas as notas individuais (nem todas foram dadas). Não atribuir erro de pronúncia apenas pela transcrição.
