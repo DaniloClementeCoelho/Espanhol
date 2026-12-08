@@ -135,3 +135,15 @@ Após o bloco inicial (perguntas 1–9), o aluno completou as perguntas 10–20 
 **Vocabulário:** inclusão expressa de «exigente», «todavía», «consejos» no banco nesta sessão; manter Ativo. «Encendida», «pasillo», «las tijeras», «el equipo», «muchos/muy», «buenos ejemplos» ainda merecem revisão sem pistas.
 
 **Próxima prioridade:** frases inéditas sem modelo prévio com SER/TENER, *cada equipo tiene*, *tienen*, *muy/muchos/mucha*, possessivos plurais e vocabulário ativo; testar retenção após intervalo e trabalhar pronúncia com áudio. Nível permanece **A1 autodeclarado**, sem avaliação formal das quatro habilidades.
+
+## 2026-12-08 — 15 frases orais, SER/TENER no presente
+
+**Resultado de referência:** **8,0/10**, baseado somente nas primeiras tentativas, conforme esclarecimento final ao aluno. Durante a fala houve uma estimativa contraditória de 8,5/10; preservar 8,0 como referência explicitamente confirmada na resposta posterior. Nota formativa, não diagnóstico CEFR.
+
+**Pontos fortes observados:** conjugação de SER/TENER na maioria das frases; produções espontâneas corretas de «Nosotros no tenemos tiempo hoy, pero somos organizados», «Ellos tienen una reunión ahora y son puntuales», «Ella tiene dos hijos y es muy organizada» e «Nosotros tenemos una duda y somos curiosos».
+
+**Correções prioritárias:** «estadístico» (não «estatístico»); «la misma edad» (não «a mesma idade»); «mucho contacto» (não «muy contacto»); «exigente» para «rotina puxada». Outras dificuldades: «él» vs «ello», «y» vs «e», «un equipo», «adolescente / un niño». Aluno pediu treino de «después», já registrado no banco como Ativo.
+
+**Nota metodológica:** houve 15 enunciados efetivamente praticados que não coincidem integralmente com a lista originalmente preparada no arquivo da série fixa. A série oral real foi consolidada no arquivo de exercícios para repetições futuras. A primeira resposta da frase 15 foi completada posteriormente com «claros»; não computar como omissão definitiva. A pronúncia exige observação de áudio, não somente SRT. Priorizar repetição das mesmas 15 frases sem pistas e aferir primeiras tentativas.
+
+**Preferência de variante:** foco em América Latina; priorizar «tú», ensinar «usted» e familiarizar com «vos» conforme região. Não tratar «usted» como erro gramatical quando corretamente conjugado.
