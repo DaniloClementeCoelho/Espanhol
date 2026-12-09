@@ -61,6 +61,8 @@
 | 07/12/2026 | **consejos / el consejo** | conselhos / o conselho; aluno usou «conselhos» em português ao traduzir «Mi abuela es muy paciente y siempre tiene buenos consejos» e pediu inclusão. Pronúncia: con-SE-jos, com **j** espanhol; revisar «buenos consejos». | **Ativo** |
 | 08/12/2026 | **después** | depois; pronúncia **des-PUÉS**, com tonicidade na última sílaba e ditongo *ue*. Solicitado expressamente pelo aluno após hesitação na repetição oral de «Tú tienes tiempo después y eres paciente». | **Ativo** |
 
+| 08/12/2026 | **prisa / tener prisa** | pressa / estar com pressa; **no tenemos prisa** = não temos pressa. Na segunda rodada de 20 frases, aluno usou «no tenemos tiempo» no lugar de «no tenemos prisa» e pediu expressamente a inclusão. Pronúncia: **PRI-sa**. | **Ativo** |
+
 <!-- 2026-12-08: «después» já incluído a pedido do aluno nesta sessão; permanece Ativo. «exigente» já existia, não duplicar. Revisar «estadístico», «la misma edad», «mucho contacto», «adolescente», «niño» a partir das dificuldades observadas, sem criar entradas duplicadas. -->
 
 <!-- 2026-12-08, frases 16–20: «la lámpara», «las tijeras», «el suelo», «mojado/mojada», «peligroso/peligrosa», «las gafas» e «todavía» foram revisitados. «Suelo», «tijeras» e «peligrosa» ainda precisaram de ajuda/correção; «mojadas» exigiu concordância. «Todavía» e «las gafas» recuperados espontaneamente. Manter todos Ativo até evidência recorrente de significado e pronúncia; sem duplicar entradas. -->
