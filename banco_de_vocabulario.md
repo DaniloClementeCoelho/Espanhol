@@ -66,3 +66,6 @@
 <!-- 2026-12-08: «después» já incluído a pedido do aluno nesta sessão; permanece Ativo. «exigente» já existia, não duplicar. Revisar «estadístico», «la misma edad», «mucho contacto», «adolescente», «niño» a partir das dificuldades observadas, sem criar entradas duplicadas. -->
 
 <!-- 2026-12-08, frases 16–20: «la lámpara», «las tijeras», «el suelo», «mojado/mojada», «peligroso/peligrosa», «las gafas» e «todavía» foram revisitados. «Suelo», «tijeras» e «peligrosa» ainda precisaram de ajuda/correção; «mojadas» exigiu concordância. «Todavía» e «las gafas» recuperados espontaneamente. Manter todos Ativo até evidência recorrente de significado e pronúncia; sem duplicar entradas. -->
+
+
+<!-- 2026-12-14: duas rodadas das 20 perguntas oficiais. Reforçar entradas existentes, sem duplicar: ingeniero/ingeniera (interferência «engenheiro/engenheira»), puntual/puntuales («pontuais/pontuales»), antiguo («nuevo» por «antiguo»), todavía (omissão), tener/tienes («tiene» com tú), tijeras («una tijera» por plural), pasillo («pasadillo» na primeira rodada), suelo («solo» na primeira rodada), prisa e billete. Evidência de melhora em «suelo», «pasillo», «billete» e «todavía»; status Ativo mantido até retenção e pronúncia recorrentes. -->
