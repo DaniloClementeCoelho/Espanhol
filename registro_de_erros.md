@@ -185,3 +185,10 @@ Evidência extraída da transcrição; distinguir erros de tradução, variantes
 - 20: «Todavía no tenemos tiempo y la ventana está abierta» (resposta concluída após sobreposição). Correta. Nota oral: 10/10.
 
 **Nota geral oral informada:** 8,0/10 nas 20 frases, somente primeiras tentativas; estimativa formativa, não cálculo reproduzível a partir de todas as notas individuais (nem todas foram dadas). Não atribuir erro de pronúncia apenas pela transcrição.
+
+
+## 2026-12-14 — duas rodadas de 20 traduções SER/TENER
+
+Fonte: transcrições SRT fornecidas na conversa. Não há aferição acústica independente; notas orais são formativas. Na segunda rodada, correções e omissões observadas: «engenheiro/engenheira» → «ingeniero/ingeniera» (perguntas 1 e 7); «nuevo» por «antiguo» e «pontuais» por «puntuales» (2); «pontuales» por «puntuales» (4); omissão de «todavía» (7); «no tiene prisa» e «tiene un reloj» com sujeito tú → «no tienes prisa», «tienes un reloj» (12 e 14); «una tijera» por «tijeras» (15). Em 3, «tienes tijeras en la mesa» é gramatical: artigo «las» não é obrigatório; não registrar como erro. Em 6, «tienes una calle cerca de tu casa» segue a construção do enunciado, embora pouco natural. Em 11, «el salón está encendido» não equivale a «está iluminado», embora uma luz possa estar encendida. A frase 5 foi completada após pista. «Un salón oscuro» e «un suelo limpio» corretos.
+
+Evidências positivas: respostas completas e corretas nas perguntas 8, 16–19 e 20; «suelo» foi recuperado corretamente na segunda rodada, após «solo» na primeira. Na primeira rodada houve «pasadillo» por «pasillo», «solo» por «suelo», «ainda/e/pontuais» por «todavía/y/puntuales» e omissões de «todavía». Na segunda rodada «pasillo», «todavía» e «suelo» apareceram corretamente em diversas respostas, mas houve novas omissões de «todavía» e erros de conjugação. Não marcar itens como resolvidos apenas por esse intervalo curto.
