@@ -155,3 +155,12 @@ Após o bloco inicial (perguntas 1–9), o aluno completou as perguntas 10–20 
 **Acertos:** «está encendida», «las gafas», «todavía», «mi habitación», «tengo gafas nuevas» e frase 20 completa correta. **Dificuldades:** «la lámpara» (acento na primeira sílaba; pediu soletração), «unas tijeras», «el suelo» (usou português «chão»), «mojadas» (concordância feminina plural), «peligrosa» e «tenemos» (disse «perigosa», «tienemos»). «Confortable» não é necessariamente incorreto em espanhol, embora «cómoda» seja mais usual.
 
 **Desvio importante:** as frases 17–20 proferidas pelo professor diferiram das cinco novas frases anteriormente salvas no GitHub. Arquivo de série fixa atualizado para preservar as frases efetivamente praticadas, com histórico da versão inicialmente planejada. Na próxima revisão, repetir as 20 efetivamente usadas. Prioridade: vocabulário ativo não recuperado sem pistas e concordância, sem inferir domínio fonético de SRT.
+
+
+## 2026-12-14 — SER/TENER, 20 frases oficiais, duas rodadas
+
+Foram realizadas duas rodadas das mesmas 20 traduções PT→ES, com foco no presente de SER/TENER e vocabulário misto do banco. A segunda rodada foi solicitada para comparar retenção no mesmo dia; as 20 frases oficiais devem ser repetidas amanhã na mesma ordem. Notas individuais da segunda rodada (conforme feedback oral, algumas após repetição/pista): 8; 7; 9; 7,5 (depois 9); 9; 8; 7; 10; 10 (após repetição); 9,5; 8,5; 8,5; 9; 8,5; 8; 10; 10; 10; 10; 10. Média das notas finais comunicadas: 9,0/10, aproximadamente; não confundir com taxa de acerto espontâneo ou avaliação CEFR.
+
+**Ponto forte:** SER/TENER geralmente bem empregados; respostas corretas sem correção nas frases 8, 16, 17, 18, 19 e 20. «Suelo» recuperado corretamente na segunda rodada. **Correções:** «ingeniero/ingeniera» versus «engenheiro/engenheira»; «tú tienes», não «tú tiene»; «todavía» sem omissão, «puntuales», «tijeras» no plural. Vocabulário para reteste: ingeniero, todavía, puntual, pasillo, tijeras, suelo, billete, prisa, antiguo. Pronúncia exata não verificável pela transcrição. Nível segue A1 autodeclarado; sem diagnóstico mensal das quatro habilidades.
+
+**Próxima sessão:** repetir exatamente as 20 perguntas oficiais de 14/12/2026, sem alterar enunciados ou ordem, e comparar primeiras tentativas antes de dar pistas. A lista integral está no arquivo `exercicios_2026-12-14_20_perguntas.md`.
