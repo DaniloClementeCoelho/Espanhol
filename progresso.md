@@ -164,3 +164,15 @@ Foram realizadas duas rodadas das mesmas 20 traduções PT→ES, com foco no pre
 **Ponto forte:** SER/TENER geralmente bem empregados; respostas corretas sem correção nas frases 8, 16, 17, 18, 19 e 20. «Suelo» recuperado corretamente na segunda rodada. **Correções:** «ingeniero/ingeniera» versus «engenheiro/engenheira»; «tú tienes», não «tú tiene»; «todavía» sem omissão, «puntuales», «tijeras» no plural. Vocabulário para reteste: ingeniero, todavía, puntual, pasillo, tijeras, suelo, billete, prisa, antiguo. Pronúncia exata não verificável pela transcrição. Nível segue A1 autodeclarado; sem diagnóstico mensal das quatro habilidades.
 
 **Próxima sessão:** repetir exatamente as 20 perguntas oficiais de 14/12/2026, sem alterar enunciados ou ordem, e comparar primeiras tentativas antes de dar pistas. A lista integral está no arquivo `exercicios_2026-12-14_20_perguntas.md`.
+
+## 2026-12-19 — revisão oral de vocabulário, SER/ESTAR e concordância
+
+**Atividade:** traduções curtas PT→ES, depois algumas frases coordenadas. A pedido do aluno, enunciados curtos e notas somente como número na escala 0–10. Sessão interrompida antes da frase «As professoras ainda estão nas salas iluminadas»; essa frase **não foi respondida**.
+
+**Ponto forte comprovado:** recuperou espontaneamente «El cargador está en la habitación», «La lámpara está apagada», «El hombre es delgado», «La chica es guapa», «Las profesoras están preocupadas», «Los cargadores están en las mochilas mojadas» e «Las habitaciones están vacías, y las camisas están mojadas». Houve também vários acertos com *todavía*, *exigente* e *muy* em frases curtas.
+
+**Correções sustentadas:** (1) «y», não «e», em duas coordenações; (2) «llenas» versus «vacías» e «cuadernos» versus «cadernos»; (3) «antigua» e singular «la habitación está iluminada», em vez de «antiga» e «las habitaciones están encendidas». «Estón» apareceu no SRT, mas houve autocorreção para «están»; aferir pronúncia com áudio real. «Preocupado» e «aburrido» foram recuperados corretamente depois de confusões iniciais. A expressão «El rapaz es hermoso» é possível, embora «El chico es guapo» seja mais habitual; não tratar como erro categórico.
+
+**Vocabulário útil:** *cargador, cuaderno, gafas, lámpara, lleno/llena, vacío/vacía, mojado, seco, preocupado, aburrido, delgado, guapo, antiguo, iluminado, encendido, todavía*.
+
+**Próxima prioridade:** traduções curtas inéditas sem pistas, retomando *y*, *lleno/vacío*, *cuaderno*, *antiguo*, *iluminado/encendido* e *están*; depois frases coordenadas. A1 permanece autodeclarado; não houve diagnóstico formal CEFR nem verificação acústica independente.
