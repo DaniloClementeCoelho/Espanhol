@@ -192,3 +192,21 @@ Evidência extraída da transcrição; distinguir erros de tradução, variantes
 Fonte: transcrições SRT fornecidas na conversa. Não há aferição acústica independente; notas orais são formativas. Na segunda rodada, correções e omissões observadas: «engenheiro/engenheira» → «ingeniero/ingeniera» (perguntas 1 e 7); «nuevo» por «antiguo» e «pontuais» por «puntuales» (2); «pontuales» por «puntuales» (4); omissão de «todavía» (7); «no tiene prisa» e «tiene un reloj» com sujeito tú → «no tienes prisa», «tienes un reloj» (12 e 14); «una tijera» por «tijeras» (15). Em 3, «tienes tijeras en la mesa» é gramatical: artigo «las» não é obrigatório; não registrar como erro. Em 6, «tienes una calle cerca de tu casa» segue a construção do enunciado, embora pouco natural. Em 11, «el salón está encendido» não equivale a «está iluminado», embora uma luz possa estar encendida. A frase 5 foi completada após pista. «Un salón oscuro» e «un suelo limpio» corretos.
 
 Evidências positivas: respostas completas e corretas nas perguntas 8, 16–19 e 20; «suelo» foi recuperado corretamente na segunda rodada, após «solo» na primeira. Na primeira rodada houve «pasadillo» por «pasillo», «solo» por «suelo», «ainda/e/pontuais» por «todavía/y/puntuales» e omissões de «todavía». Na segunda rodada «pasillo», «todavía» e «suelo» apareceram corretamente em diversas respostas, mas houve novas omissões de «todavía» e erros de conjugação. Não marcar itens como resolvidos apenas por esse intervalo curto.
+
+## 2026-12-19 — prática oral de vocabulário e concordância
+
+Fonte: transcrições SRT da sessão; não há análise acústica independente. Registrar apenas produções observadas, distinguindo acertos após dica.
+
+|Data|Categoria|Produção observada|Forma-alvo|Evidência|Status|
+|-|-|-|-|-|
+|2026-12-19|Vocabulário|«El hombre está ocupado» para «preocupado»|«El hombre está preocupado»|Depois produziu «La mujer está preocupada» e «Las profesoras están preocupadas» sem ajuda|Improving|
+|2026-12-19|Vocabulário|«La mujer está entediada»|«La mujer está aburrida»|Depois «El hombre está aburrido» e «Las mujeres están aburridas» corretos|Improving|
+|2026-12-19|Artigo|«camisa está mojada»; «[cu]aderno está seco» conforme SRT|«La camisa está mojada»; «El cuaderno está seco»|Artigos omitidos na transcrição; início de «cuaderno» possivelmente cortado|Improving|
+|2026-12-19|Conjugação transcrita|«Las gafas estón en la mesa»; «Los libros estón...»|«Las gafas están en la mesa»; «Los libros están...»|Autocorreção «están» na segunda frase; não afirmar erro fonético definitivo a partir de SRT|Active|
+|2026-12-19|Interferência lexical|«Los cadernos están secos»|«Los cuadernos están secos»|Uma ocorrência; «cuadernos» correto em outra frase após autocorreção|Improving|
+|2026-12-19|Conjunção|«e las mujeres»; «e los ... cuadernos»|«y las mujeres»; «y los cuadernos»|Duas ocorrências; repetição correta após orientação|Active|
+|2026-12-19|Opostos|«Las mochilas están vacías» para «cheias»|«Las mochilas están llenas»|Corrigiu «llenas y los cuadernos» após dica; «La habitación está llena» correto anteriormente|Active|
+|2026-12-19|Interferência e concordância|«La casa antiga está oscura... las habitaciones están encendidas»|«La casa antigua está oscura, pero la habitación está iluminada»|Repetiu corretamente após modelo; contraste encendido/iluminado já trabalhado|Improving|
+|2026-12-19|Precisão lexical|«El rapaz es hermoso» para «O rapaz é bonito»|«El chico es guapo» é opção mais habitual|«Hermoso» e «rapaz» existem em espanhol; não classificar como erro gramatical absoluto; «La chica es guapa» correto depois|Revisar|
+
+**Evidência positiva:** produções espontâneas corretas «El cargador está en la habitación», «La lámpara está apagada», «El hombre es delgado», «La chica es guapa», «Las profesoras están preocupadas», «Los cargadores están en las mochilas mojadas». «El cargador está en la mochila» foi produzido após fornecimento da frase. Não alterar status para Resolvido sem evidência recorrente de significado e pronúncia.
