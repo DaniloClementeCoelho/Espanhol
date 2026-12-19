@@ -69,3 +69,5 @@
 
 
 <!-- 2026-12-14: duas rodadas das 20 perguntas oficiais. Reforçar entradas existentes, sem duplicar: ingeniero/ingeniera (interferência «engenheiro/engenheira»), puntual/puntuales («pontuais/pontuales»), antiguo («nuevo» por «antiguo»), todavía (omissão), tener/tienes («tiene» com tú), tijeras («una tijera» por plural), pasillo («pasadillo» na primeira rodada), suelo («solo» na primeira rodada), prisa e billete. Evidência de melhora em «suelo», «pasillo», «billete» e «todavía»; status Ativo mantido até retenção e pronúncia recorrentes. -->
+
+<!-- 2026-12-19: revisão oral de vocabulário já registrado, sem entradas duplicadas: cargador (precisou de modelo inicialmente, recuperou depois), gafas (recuperou), lámpara (recuperou), lleno/llena e vacío/vacía (troca «vacías» por «llenas» em uma frase), mojado/mojada, cuaderno («cadernos» em uma resposta), aburrido («entediada» antes de acertos), preocupado («ocupado» antes de acertos), guapo/guapa (acerto posterior), delgado (acerto), antiguo («antiga» em frase), iluminado/encendido (confusão), y («e» recorrente), están («estón» na transcrição). Manter status Ativo; SRT não permite confirmar pronúncia. -->
